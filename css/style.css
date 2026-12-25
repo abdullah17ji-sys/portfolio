@@ -3,7 +3,8 @@
    ========================================================= */
 
 :root {
-	--font-display: "Manrope", system-ui, sans-serif;
+	--font-display: "Sansita", "Manrope", sans-serif;
+	--font-title: "Manrope", system-ui, sans-serif;
 	--font-body: "Inter", system-ui, sans-serif;
 	--weight-regular: 400;
 	--weight-medium: 500;
@@ -14,58 +15,56 @@
 	--text-body: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
 	--text-lead: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
 	--text-card-title: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
-	--text-section: clamp(1.8rem, 1.2rem + 2vw, 2.65rem);
-	--text-display: clamp(2.5rem, 1.35rem + 4.5vw, 5.2rem);
+	--text-section: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
+	--text-display: clamp(3.1rem, 1.9rem + 4.6vw, 6.2rem);
 	--text-metric: 1.5rem;
 	--leading-body: 1.7;
 	--leading-label: 1.4;
 	--leading-heading: 1.2;
 
-	--ink: #16232c;
-	--muted: #5b6b74;
-	--soft-muted: #78858c;
+	--ink: #123b2c;
+	--muted: #2f5a4a;
+	--soft-muted: #4a7263;
 
-	--paper: #f7f5f0;
+	--paper: #b9e5eb;
 	--white: #ffffff;
 	--surface: rgba(255, 255, 255, 0.78);
 
-	--line: #d8d2c4;
-	--line-soft: rgba(22, 35, 44, 0.10);
+	--line: rgba(18, 59, 44, 0.22);
+	--line-soft: rgba(18, 59, 44, 0.10);
 
-	--blueprint: #1f5f8b;
-	--blueprint-dark: #123a54;
-	--blueprint-soft: rgba(31, 95, 139, 0.08);
+	--blueprint: #74509e;
+	--blueprint-dark: #5b3c82;
+	--blueprint-soft: rgba(116, 80, 158, 0.08);
 
-	--signal: #d1552c;
-	--signal-dark: #a83f1c;
-
-	--grid-line: rgba(31, 95, 139, 0.055);
+	--signal: #74509e;
+	--signal-dark: #5b3c82;
 
 	--radius-card: clamp(1.25rem, 2vw, 1.5rem);
 	--radius-button: 999px;
 	--radius-navbar: 999px;
-	--card-background: rgba(255, 255, 255, 0.72);
-	--card-border: rgba(216, 210, 196, 0.8);
+	--card-background: rgba(255, 255, 255, 0.8);
+	--card-border: rgba(255, 255, 255, 0.8);
 
 	--shadow-soft:
-		0 1px 2px rgba(22, 35, 44, 0.03),
-		0 8px 28px rgba(22, 35, 44, 0.035);
+		0 1px 2px rgba(18, 59, 44, 0.03),
+		0 8px 28px rgba(18, 59, 44, 0.035);
 
 	--shadow-hover:
-		0 2px 4px rgba(22, 35, 44, 0.04),
-		0 14px 36px rgba(22, 35, 44, 0.07);
+		0 2px 4px rgba(18, 59, 44, 0.04),
+		0 14px 36px rgba(18, 59, 44, 0.07);
 
 	--ease: cubic-bezier(0.4, 0, 0.2, 1);
 	/* Shared glass and control tokens. */
-	--glass-border: rgba(216, 210, 196, 0.42);
-	--glass-background: rgba(247, 245, 240, 0.66);
-	--control-background: rgba(247, 245, 240, 0.58);
-	--control-hover-background: rgba(247, 245, 240, 0.88);
-	--control-border: rgba(31, 95, 139, 0.32);
-	--primary-background: color-mix(in srgb, var(--signal) 78%, var(--signal-dark));
-	--control-shadow: 0 1px 2px rgba(22, 35, 44, 0.04), 0 4px 12px rgba(22, 35, 44, 0.04);
-	--control-shadow-hover: 0 2px 4px rgba(22, 35, 44, 0.05), 0 7px 18px rgba(22, 35, 44, 0.08);
-	--glass-shadow: 0 2px 5px rgba(22, 35, 44, 0.04), 0 12px 32px rgba(22, 35, 44, 0.08);
+	--glass-border: rgba(255, 255, 255, 0.42);
+	--glass-background: rgba(255, 255, 255, 0.86);
+	--control-background: rgba(255, 255, 255, 0.58);
+	--control-hover-background: rgba(255, 255, 255, 0.88);
+	--control-border: rgba(116, 80, 158, 0.32);
+	--primary-background: var(--signal);
+	--control-shadow: 0 1px 2px rgba(18, 59, 44, 0.04), 0 4px 12px rgba(18, 59, 44, 0.04);
+	--control-shadow-hover: 0 2px 4px rgba(18, 59, 44, 0.05), 0 7px 18px rgba(18, 59, 44, 0.08);
+	--glass-shadow: 0 2px 5px rgba(18, 59, 44, 0.04), 0 12px 32px rgba(18, 59, 44, 0.08);
 	--interaction-duration: 220ms;
 	--nav-top: 1rem;
 	--nav-clearance: 6.5rem;
@@ -91,18 +90,7 @@ body {
 
 	color: var(--ink);
 
-	/*
-	   Continuous engineering grid across the entire website.
-	   The grid belongs to the body so it does not restart
-	   between sections.
-	*/
 	background-color: var(--paper);
-
-	background-image:
-		linear-gradient(var(--grid-line) 1px, transparent 1px),
-		linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-
-	background-size: 32px 32px;
 
 	font-family: var(--font-body);
 	font-size: var(--text-body);
@@ -167,7 +155,7 @@ button:focus-visible {
 	margin: var(--nav-top) auto 0;
 	border: 1px solid var(--glass-border);
 	border-radius: var(--radius-navbar);
-	background: rgba(247, 245, 240, 0.96);
+	background: rgba(255, 255, 255, 0.96);
 	box-shadow: var(--glass-shadow);
 }
 
@@ -413,7 +401,7 @@ h3 {
 	color: var(--ink);
 
 	font-family: var(--font-display);
-	font-weight: var(--weight-bold);
+	font-weight: var(--weight-regular);
 }
 
 h1 {
@@ -423,7 +411,7 @@ h1 {
 
 	font-size: var(--text-display);
 	line-height: 1.08;
-	letter-spacing: -0.035em;
+	letter-spacing: 0;
 }
 
 h2 {
@@ -433,12 +421,13 @@ h2 {
 
 	font-size: var(--text-section);
 	line-height: var(--leading-heading);
-	letter-spacing: -0.02em;
+	letter-spacing: 0;
 }
 
 h3 {
 	margin: 0 0 0.8rem;
 
+	font-family: var(--font-title);
 	font-size: var(--text-card-title);
 	font-weight: var(--weight-semibold);
 	line-height: 1.3;
@@ -607,7 +596,7 @@ p {
 @media (hover: hover) {
 	.button:hover,
 	.resource-button:hover {
-		border-color: rgba(31, 95, 139, 0.48);
+		border-color: rgba(116, 80, 158, 0.48);
 		background: var(--control-hover-background);
 		box-shadow: var(--control-shadow-hover);
 		transform: translateY(-1px);
@@ -622,7 +611,7 @@ p {
 
 .button:active,
 .resource-button:active {
-	box-shadow: 0 1px 2px rgba(22, 35, 44, 0.05);
+	box-shadow: 0 1px 2px rgba(18, 59, 44, 0.05);
 	transform: translateY(0);
 }
 
@@ -703,15 +692,15 @@ p {
 
 .project-card:focus-within,
 .skill-group:focus-within {
-	border-color: rgba(31, 95, 139, 0.25);
+	border-color: rgba(116, 80, 158, 0.25);
 	box-shadow: var(--shadow-hover);
 }
 
 @media (hover: hover) and (pointer: fine) {
 	.project-card:hover,
 	.skill-group:hover {
-		border-color: rgba(31, 95, 139, 0.25);
-		background: rgba(255, 255, 255, 0.82);
+		border-color: rgba(116, 80, 158, 0.25);
+		background-color: rgba(255, 255, 255, 0.92);
 		box-shadow: var(--shadow-hover);
 	}
 }
@@ -767,7 +756,7 @@ ul {
 
 	font-weight: var(--weight-semibold);
 
-	text-decoration-color: rgba(31, 95, 139, 0.35);
+	text-decoration-color: rgba(116, 80, 158, 0.35);
 	text-decoration-thickness: 1px;
 	text-underline-offset: 4px;
 
@@ -990,5 +979,502 @@ ul {
 
 	.resource-button {
 		width: 100%;
+	}
+}
+
+
+/* =========================================================
+   SAUDI THEME — baby blue sky, lavender and palm green.
+   The lettering leads. Lavender hills roll into a palm-green
+   About section, then the sky returns.
+   ========================================================= */
+
+:root {
+	--green: #123b2c;
+	--hill-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'%3E%3Cpath d='M0 87.9C30 95.0 60 100.3 90 103.2C120 106.1 150 106.5 180 104.9C210 103.2 240 99.5 270 95.1C300 90.6 330 85.4 360 80.7C390 76.0 420 71.8 450 68.9C480 66.0 510 64.2 540 63.4C570 62.6 600 62.7 630 62.7C660 62.7 690 62.5 720 61.4C750 60.3 780 58.1 810 54.8C840 51.4 870 46.8 900 41.8C930 36.9 960 31.5 990 27.1C1020 22.7 1050 19.3 1080 18.0C1110 16.8 1140 17.7 1170 21.2C1200 24.6 1230 30.4 1260 37.9C1290 45.3 1320 54.3 1350 63.2C1380 72.1 1410 80.8 1440 87.9V240H0Z' fill='%2374509e' fill-opacity='0.38'/%3E%3C/svg%3E");
+	--hill-mid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'%3E%3Cpath d='M0 111.0C30 109.0 60 107.9 90 107.5C120 107.1 150 107.2 180 107.2C210 107.2 240 106.9 270 105.7C300 104.6 330 102.4 360 99.2C390 96.1 420 91.9 450 87.4C480 83.0 510 78.2 540 74.4C570 70.6 600 67.6 630 66.6C660 65.5 690 66.3 720 69.2C750 72.1 780 77.0 810 83.2C840 89.4 870 96.8 900 104.1C930 111.4 960 118.5 990 124.2C1020 130.0 1050 134.3 1080 136.6C1110 138.9 1140 139.2 1170 137.9C1200 136.6 1230 133.7 1260 130.3C1290 126.9 1320 122.9 1350 119.4C1380 116.0 1410 113.0 1440 111.0V240H0Z' fill='%2374509e' fill-opacity='1'/%3E%3C/svg%3E");
+	--hill-front: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'%3E%3Cpath d='M0 145.9C30 141.8 60 137.5 90 134.0C120 130.6 150 128.0 180 127.0C210 126.1 240 126.8 270 129.3C300 131.8 330 136.1 360 141.4C390 146.7 420 153.1 450 159.3C480 165.5 510 171.5 540 176.3C570 181.2 600 184.7 630 186.6C660 188.5 690 188.8 720 187.7C750 186.7 780 184.4 810 181.7C840 179.0 870 175.9 900 173.2C930 170.6 960 168.4 990 167.1C1020 165.7 1050 165.1 1080 164.9C1110 164.8 1140 165.1 1170 165.0C1200 165.0 1230 164.6 1260 163.4C1290 162.2 1320 160.0 1350 157.0C1380 153.9 1410 150.0 1440 145.9V240H0Z' fill='%23123b2c' fill-opacity='1'/%3E%3C/svg%3E");
+	--sky-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 240' preserveAspectRatio='none'%3E%3Cpath d='M0 157.8C30 157.0 60 154.2 90 150.6C120 147.0 150 142.5 180 138.4C210 134.3 240 130.6 270 127.8C300 125.1 330 123.4 360 122.5C390 121.7 420 121.6 450 121.6C480 121.7 510 121.7 540 120.8C570 120.0 600 118.3 630 115.5C660 112.7 690 108.8 720 104.3C750 99.9 780 95.0 810 90.8C840 86.6 870 83.1 900 81.4C930 79.7 960 79.8 990 82.2C1020 84.6 1050 89.2 1080 95.3C1110 101.5 1140 109.1 1170 117.0C1200 124.8 1230 132.8 1260 139.4C1290 146.0 1320 151.3 1350 154.5C1380 157.6 1410 158.7 1440 157.8V240H0Z' fill='%23b9e5eb' fill-opacity='1'/%3E%3C/svg%3E");
+	--ornament: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='24'%3E%3Cg fill='none' stroke='%23b9e5eb' stroke-width='1.5'%3E%3Cpath d='M0 22L12 4L24 22M24 22L36 4L48 22M48 22L60 4L72 22M72 22L84 4L96 22M96 22L108 4L120 22M120 22L132 4L144 22M144 22L156 4L168 22M168 22L180 4L192 22M192 22L204 4L216 22M216 22L228 4L240 22M240 22L252 4L264 22M264 22L276 4L288 22M288 22L300 4L312 22M312 22L324 4L336 22M336 22L348 4L360 22M360 22L372 4L384 22M384 22L396 4L408 22M408 22L420 4L432 22M432 22L444 4L456 22M456 22L468 4L480 22M480 22L492 4L504 22M504 22L516 4L528 22M528 22L540 4L552 22M552 22L564 4L576 22M576 22L588 4L600 22M600 22L612 4L624 22M624 22L636 4L648 22M648 22L660 4L672 22M672 22L684 4L696 22M696 22L708 4L720 22'/%3E%3Cpath d='M8 22L12 15L16 22M32 22L36 15L40 22M56 22L60 15L64 22M80 22L84 15L88 22M104 22L108 15L112 22M128 22L132 15L136 22M152 22L156 15L160 22M176 22L180 15L184 22M200 22L204 15L208 22M224 22L228 15L232 22M248 22L252 15L256 22M272 22L276 15L280 22M296 22L300 15L304 22M320 22L324 15L328 22M344 22L348 15L352 22'/%3E%3Cpath d='M720 22H1440M720 15H1440M720 8H1440'/%3E%3C/g%3E%3C/svg%3E");
+	--hills-height: clamp(8rem, 14.5vw, 17rem);
+}
+
+body {
+	overflow-x: clip;
+}
+
+main {
+	overflow: clip;
+}
+
+.hero,
+.content-section {
+	isolation: isolate;
+	border-top: 0;
+}
+
+h1,
+h2 {
+	font-style: italic;
+	font-weight: var(--weight-bold);
+	letter-spacing: -0.015em;
+	text-wrap: balance;
+}
+
+/* Rolling hills: two layers, each twice the viewport wide so they
+   can drift at different speeds. */
+.hero::before,
+.hero::after,
+#contact::before,
+#contact::after {
+	content: "";
+
+	position: absolute;
+	z-index: -1;
+	bottom: -1px;
+	left: 50%;
+
+	width: 200vw;
+	height: var(--hills-height);
+	margin-inline: -50vw 0;
+
+	background: var(--hill-back) left bottom / 100vw 100% repeat-x;
+	pointer-events: none;
+}
+
+.hero::after,
+#contact::after {
+	background-image: var(--hill-front), var(--hill-mid);
+}
+
+/* The long paper title stays in the readable typeface. */
+#research h2 {
+	font-style: normal;
+
+	font-family: var(--font-title);
+	font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.15rem);
+	font-weight: var(--weight-bold);
+	letter-spacing: -0.02em;
+}
+
+#research .eyebrow {
+	display: flex;
+}
+
+
+/* ---------- Hero ---------- */
+
+.hero {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: center;
+
+	min-height: min(calc(100svh - 5.3rem), 68rem);
+	padding-top: 2.75rem;
+	padding-bottom: calc(var(--hills-height) * 0.86);
+
+	text-align: center;
+}
+
+.hero h1 {
+	max-width: none;
+
+	font-size: clamp(2.5rem, 10vw, 9.6rem);
+	line-height: 0.96;
+	letter-spacing: -0.02em;
+}
+
+.hero .hero-title {
+	margin: 1.6rem 0 0.6rem;
+
+	font-size: clamp(1.1rem, 1rem + 0.6vw, 1.5rem);
+}
+
+.hero .intro {
+	max-width: 40rem;
+
+	color: var(--ink);
+
+	font-size: clamp(1rem, 0.95rem + 0.3vw, 1.18rem);
+}
+
+.hero .button-row {
+	justify-content: center;
+
+	margin-top: 1.4rem;
+}
+
+/* Words are split by the script for the entrance; text is unchanged. */
+.hero h1 .word {
+	display: inline-block;
+
+	padding: 0.14em 0.08em 0.2em;
+	margin: -0.14em -0.08em -0.2em;
+
+	overflow: clip;
+}
+
+.hero h1 .word > span {
+	display: inline-block;
+}
+
+
+/* ---------- About: palm green ---------- */
+
+#about {
+	--ink: #ffffff;
+	--blueprint: #b9e5eb;
+	--blueprint-dark: #b9e5eb;
+
+	padding-top: 3.5rem;
+	padding-bottom: calc(var(--hills-height) * 0.75 + 4rem);
+
+	text-align: center;
+}
+
+#about::before,
+#about::after {
+	content: "";
+
+	position: absolute;
+	z-index: -1;
+	left: 50%;
+
+	pointer-events: none;
+}
+
+#about::before {
+	inset-block: 0;
+
+	width: 100vw;
+	margin-left: -50vw;
+
+	background: var(--green);
+}
+
+#about::after {
+	bottom: -1px;
+
+	width: 200vw;
+	height: calc(var(--hills-height) * 0.75);
+	margin-left: -50vw;
+
+	background: var(--sky-wave) left bottom / 100vw 100% repeat-x;
+}
+
+#about > *,
+#contact > * {
+	margin-inline: auto;
+}
+
+#about h2 {
+	max-width: 64rem;
+
+	font-size: clamp(2.3rem, 1.3rem + 4.4vw, 5.4rem);
+	line-height: 1.04;
+}
+
+#about h2 + p {
+	max-width: 48rem;
+
+	font-size: clamp(1.02rem, 0.95rem + 0.4vw, 1.25rem);
+	line-height: 1.75;
+}
+
+
+/* ---------- Skills ---------- */
+
+#skills h2 {
+	font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4.4rem);
+	line-height: 1.06;
+}
+
+.skills-grid {
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.skill-group {
+	grid-column: span 2;
+}
+
+.skill-group:nth-child(n + 4) {
+	grid-column: span 3;
+}
+
+.skill-group p {
+	margin-bottom: 0;
+}
+
+
+/* ---------- Contact ---------- */
+
+#contact {
+	padding-bottom: calc(var(--hills-height) + 2rem);
+
+	text-align: center;
+}
+
+#contact h2 {
+	font-size: clamp(3rem, 1.6rem + 6vw, 7rem);
+	line-height: 1;
+}
+
+.contact-list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.4rem 2rem;
+
+	border: 1px solid var(--card-border);
+	border-radius: var(--radius-card);
+	padding: 1.6rem 1.8rem;
+
+	background: var(--card-background);
+
+	text-align: start;
+}
+
+.contact-list p {
+	margin: 0;
+
+	overflow-wrap: anywhere;
+}
+
+
+/* ---------- Research panel ---------- */
+
+.research-details {
+	max-width: none;
+
+	border: 1px solid var(--card-border);
+	border-radius: var(--radius-card);
+	padding: clamp(1.4rem, 3vw, 2.4rem);
+
+	background: var(--card-background);
+	box-shadow: var(--shadow-soft);
+}
+
+.publication-metric dd {
+	font-family: var(--font-display);
+	font-size: clamp(2.8rem, 2.2rem + 1.8vw, 4rem);
+	font-style: italic;
+	font-variant-numeric: tabular-nums;
+	font-weight: var(--weight-bold);
+	line-height: 1.05;
+}
+
+
+/* ---------- Featured publication card ---------- */
+
+.project-card:last-child {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	border-color: var(--ink);
+
+	background: var(--ink) var(--ornament) left bottom 0.8rem / 1440px 24px repeat-x;
+}
+
+.project-card:last-child h3 {
+	font-family: var(--font-display);
+	font-size: clamp(2.2rem, 4vw, 3.4rem);
+	font-style: italic;
+	font-weight: var(--weight-bold);
+}
+
+.project-card:last-child :is(p, h3, a) {
+	color: var(--white);
+}
+
+.project-card:last-child :is(.card-label, .publication-card-status) {
+	color: var(--paper);
+}
+
+.project-card:last-child .card-label::before {
+	background: var(--paper);
+}
+
+.project-card:last-child .text-link {
+	text-decoration-color: var(--paper);
+}
+
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+	width: 100%;
+
+	border-top: 0;
+	padding: 4.2rem 1.5rem 2rem;
+
+	background: var(--ink) var(--ornament) center 1.2rem / 1440px 24px repeat-x;
+	color: var(--white);
+
+	text-align: center;
+}
+
+.site-footer p {
+	max-width: none;
+
+	color: inherit;
+}
+
+/* ---------- Tablet and mobile ---------- */
+
+@media (max-width: 900px) {
+
+	.skill-group,
+	.skill-group:nth-child(n + 4) {
+		grid-column: span 3;
+	}
+
+	.skill-group:last-child {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 760px) {
+
+	:root {
+		--hills-height: 34vw;
+	}
+
+	.site-nav {
+		align-items: stretch;
+
+		padding-block: 0.35rem 0.4rem;
+
+		gap: 0;
+	}
+
+	.site-logo {
+		min-height: 44px;
+	}
+
+	/* One swipeable row instead of wrapped links. */
+	.nav-links {
+		flex-wrap: nowrap;
+
+		margin-inline: -0.65rem;
+		padding-right: 2rem;
+
+		overflow-x: auto;
+		overscroll-behavior-x: contain;
+		scrollbar-width: none;
+
+		-webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent);
+		mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent);
+	}
+
+	.nav-links::-webkit-scrollbar {
+		display: none;
+	}
+
+	.nav-links li {
+		flex: none;
+	}
+
+	.hero {
+		min-height: calc(100svh - 7.2rem);
+	}
+
+	.hero h1 {
+		font-size: 13vw;
+	}
+
+	.hero .button-row {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+		width: 100%;
+		max-width: 24rem;
+	}
+
+	#about {
+		padding-top: 2.5rem;
+	}
+
+	.skills-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.skill-group,
+	.skill-group:nth-child(n + 4),
+	.skill-group:last-child {
+		grid-column: auto;
+	}
+
+	.project-card:last-child {
+		padding-block: 2.2rem 3.4rem;
+	}
+
+	.contact-list {
+		grid-template-columns: 1fr;
+	}
+
+	.text-link {
+		display: inline-flex;
+		align-items: center;
+
+		min-height: 44px;
+	}
+}
+
+
+/* ---------- Motion ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+
+	/* The name rises word by word (script); the rest follows it. */
+	.hero h1 {
+		animation: appear 1ms linear 120ms backwards;
+	}
+
+	.hero > :not(h1) {
+		animation: rise-in 800ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+	}
+
+	.hero > .hero-title {
+		animation-delay: 650ms;
+	}
+
+	.hero > .intro {
+		animation-delay: 750ms;
+	}
+
+	.hero > .button-row {
+		animation-delay: 850ms;
+	}
+
+	/* Slow drift; the far hill moves slower, so the land has depth. */
+	.hero::after,
+	#contact::after {
+		animation: drift 80s linear infinite;
+	}
+
+	.hero::before,
+	#contact::before,
+	#about::after {
+		animation: drift 130s linear infinite reverse;
+	}
+}
+
+@keyframes appear {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes rise-in {
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+}
+
+@keyframes drift {
+	to {
+		transform: translateX(-100vw);
 	}
 }
